@@ -205,7 +205,7 @@ export class InstagramProvider
 
     if (body.indexOf('2207032') > -1) {
       return {
-        type: 'bad-body' as const,
+        type: 'retry' as const,
         value: 'Failed to create media, please try again',
       };
     }
